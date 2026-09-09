@@ -1,18 +1,18 @@
 <tr-TR>
-32 bit Android telefonlar yeniden destekleniyor. 64 bit kullanıcılar aynı küçük indirmeyi alır.
+İsteğe bağlı çevrimiçi skor tablosu eklendi. Çevrimdışı oynamaya devam edebilirsiniz. Android 16 uyumu.
 </tr-TR>
 <en-US>
-32-bit Android phones are supported again. 64-bit users still get the same small download.
+Optional online scoreboard added. You can still play offline. Android 16 compatibility.
 </en-US>
 <es-419>
-Los teléfonos Android de 32 bits vuelven a ser compatibles. Quienes usan 64 bits siguen descargando el mismo tamaño reducido.
+Se agregó una tabla de puntuaciones en línea opcional. Sigues pudiendo jugar sin conexión. Compatibilidad con Android 16.
 </es-419>
 <pt-BR>
-Celulares Android de 32 bits voltaram a ser compatíveis. Quem usa 64 bits continua com o mesmo download pequeno.
+Placar online opcional adicionado. Você ainda pode jogar offline. Compatibilidade com Android 16.
 </pt-BR>
 <id>
-Ponsel Android 32-bit didukung lagi. Pengguna 64-bit tetap mendapat unduhan yang sama kecilnya.
+Papan skor daring opsional ditambahkan. Tetap bisa bermain luring. Kompatibilitas Android 16.
 </id>
 <hi-IN>
-32-बिट Android फ़ोन फिर से समर्थित हैं। 64-बिट उपयोगकर्ताओं को वही छोटा डाउनलोड मिलता है।
+वैकल्पिक ऑनलाइन स्कोरबोर्ड जोड़ा गया। ऑफ़लाइन खेलना जारी रख सकते हैं। Android 16 संगतता।
 </hi-IN>

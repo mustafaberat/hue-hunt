@@ -8,7 +8,7 @@ alwaysApply: true
 `pubspec.yaml` → `version: X.Y.Z+CODE`
 `AppIdentity.version` → `'X.Y.Z'` (aynı X.Y.Z, +CODE yok)
 
-Son Play yüklemesi **v3.0.0** (`3.0.0+3`). Repo: v3.0.1+3.
+Son Play yüklemesi **v3.0.0** (`3.0.0+3`). Repo: v4.0.0+4.
 
 | Parça | Ne zaman artar | Sonra |
 |---|---|---|

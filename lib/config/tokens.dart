@@ -21,7 +21,7 @@ abstract final class AppIdentity {
   static const String packageId = 'com.arusoft.huehunt';
 
   /// pubspec `version` ile aynı X.Y.Z (Play +CODE hariç).
-  static const String version = '3.0.3';
+  static const String version = '4.0.0';
 
   /// Top-5 skorboard. GET/POST [scoresUrl].
   static const String scoresUrl =
